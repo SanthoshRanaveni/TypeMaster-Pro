@@ -1,0 +1,21 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+app/assets/app.ico
+
+# Local runtime user data & databases
+user_data/
+*.db
+*.sqlite
+*.sqlite3
+*.wav
